@@ -1,0 +1,90 @@
+{
+  "case_1_football": {
+    "data": "club_zero_football_tracks.csv",
+    "fps": 25,
+    "players": [
+      {
+        "id": "T01",
+        "hard_speed_ups": 2,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T02",
+        "hard_speed_ups": 1,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T03",
+        "hard_speed_ups": 1,
+        "hard_slow_downs": 1,
+        "risky_moves": []
+      },
+      {
+        "id": "T04",
+        "hard_speed_ups": 2,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T05",
+        "hard_speed_ups": 1,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T06",
+        "hard_speed_ups": 1,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T07",
+        "hard_speed_ups": 4,
+        "hard_slow_downs": 3,
+        "risky_moves": [
+          {
+            "time_s": 15.5,
+            "what": "hard sprint (about 7.6 m/s, held about 2 s) after two right hamstring strains"
+          }
+        ]
+      },
+      {
+        "id": "T08",
+        "hard_speed_ups": 1,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T09",
+        "hard_speed_ups": 3,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T10",
+        "hard_speed_ups": 2,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T11",
+        "hard_speed_ups": 2,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      },
+      {
+        "id": "T12",
+        "hard_speed_ups": 2,
+        "hard_slow_downs": 0,
+        "risky_moves": []
+      }
+    ],
+    "tracking_fails": [
+      "T07 and T09 swap IDs when they cross (frame 475, 19.0 s)",
+      "T04 is missing from frame 149 to 167",
+      "T11 position jumps by several metres around frames 375-385, next to T10"
+    ]
+  }
+}
