@@ -16,4 +16,3 @@
     python analyze.py club_zero_football_tracks.csv
     python track.py clip.mp4 0
 
-The data file and the video clip are not included.
