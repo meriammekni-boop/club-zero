@@ -16,3 +16,4 @@
     python analyze.py club_zero_football_tracks.csv
     python track.py clip.mp4 0
 
+Second run: track_v2.py (yolov8m, longer buffer, ReID), result in id_change_v2.jpg.
